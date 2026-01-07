@@ -3,6 +3,8 @@ import base64
 from dotenv import load_dotenv
 from groq import Groq
 
+import utils.transport
+import utils.session
 # Load API key
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
